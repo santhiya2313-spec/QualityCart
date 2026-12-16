@@ -1,0 +1,51 @@
+Test Case ID,Module,Test Scenario,Test Steps,Expected Result,Priority,Status
+QC001,Registration,Register with valid details,Enter valid details and submit,Account should be created,High,Not Executed
+QC002,Registration,Submit empty registration form,Click register without entering details,Validation messages should appear,Medium,Not Executed
+QC003,Login,Login with valid credentials,Enter valid username and password,User should log in successfully,High,Not Executed
+QC004,Login,Login with invalid password,Enter incorrect password,Error message should appear,High,Not Executed
+QC005,Search,Search for an existing product,Enter product name and search,Matching products should appear,High,Not Executed
+QC006,Search,Search for unavailable product,Enter unavailable product name,No results message should appear,Medium,Not Executed
+QC007,Cart,Add product to cart,Click Add to Cart,Product should appear in cart,High,Not Executed
+QC008,Cart,Remove product from cart,Click Remove,Product should be removed,Medium,Not Executed
+QC009,Cart,Update product quantity,Change product quantity,Cart total should update,High,Not Executed
+QC010,Checkout,Submit checkout with empty fields,Leave mandatory fields empty and submit,Validation should appear,High,Not Executed
+QC011,Checkout,Enter valid delivery details,Complete mandatory delivery fields,Details should be accepted,High,Not Executed
+QC012,Order,Place an order with valid details,Complete demo order workflow,Order confirmation should appear,High,Not Executed
+QC013,Navigation,Open product details,Click a product,Correct product details should appear,Medium,Not Executed
+QC014,UI,Check mobile responsiveness,Open website on mobile viewport,Layout should adapt to screen,Medium,Not Executed
+QC015,Security,Check password masking,Enter password in login field,Password should be masked,Medium,Not Executed
+QC016,Registration,Register with invalid email format,Enter email without '@' and submit,Invalid email message should appear,Medium,Not Executed
+QC017,Registration,Register with weak password,Enter a 3-character password and submit,Password strength error should appear,Medium,Not Executed
+QC018,Registration,Register with already used email,Enter an existing email and submit,Duplicate account message should appear,High,Not Executed
+QC019,Registration,Password and confirm password mismatch,Enter different values in both fields,Mismatch error should appear,Medium,Not Executed
+QC020,Login,Login with empty fields,Click Login without entering anything,Mandatory field messages should appear,Medium,Not Executed
+QC021,Login,Login with unregistered user,Enter an unregistered email and any password,Account not found error should appear,Medium,Not Executed
+QC022,Login,Logout from account,"Login, then click Logout",User should be logged out and redirected to home,High,Not Executed
+QC023,Login,Forgot password link,Click 'Forgot Password',Password reset page should open,Low,Not Executed
+QC024,Search,Search using partial keyword,Enter first 3 letters of a product name,Relevant products should appear,Medium,Not Executed
+QC025,Search,Search is case-insensitive,Search 'SHOES' and 'shoes',Both searches should give same results,Low,Not Executed
+QC026,Search,Search with special characters,Enter '@#$%' and search,No crash; no-results message should appear,Medium,Not Executed
+QC027,Search,Sort results by price,Select 'Price: Low to High',Products should be sorted ascending by price,Medium,Not Executed
+QC028,Filter,Filter by price range,Set min and max price and apply,Only products in range should appear,High,Not Executed
+QC029,Filter,Filter by category,Select a category,Only products of that category should appear,High,Not Executed
+QC030,Filter,Filter by rating,Select '4 stars & above',Only products rated 4+ should appear,Low,Not Executed
+QC031,Filter,Clear all filters,"Apply filters, then click Clear",All products should be displayed again,Low,Not Executed
+QC032,Product Details,Product images display,Open a product page,All product images should load correctly,Medium,Not Executed
+QC033,Product Details,Out-of-stock product behaviour,Open an out-of-stock product,'Out of stock' label shown; Add to Cart disabled,High,Not Executed
+QC034,Cart,Set quantity to zero,Change product quantity to 0,Item removed or error shown; total remains valid,Medium,Not Executed
+QC035,Cart,Cart persists after refresh,"Add item, refresh the page",Cart items should remain,Medium,Not Executed
+QC036,Cart,Cart total calculation,Add 3 items with different prices,Total should equal sum of price x quantity,High,Not Executed
+QC037,Cart,Empty cart message,Remove all items from cart,'Your cart is empty' message should appear,Low,Not Executed
+QC038,Checkout,Invalid pincode,Enter a 3-digit pincode,Invalid pincode message should appear,Medium,Not Executed
+QC039,Checkout,Invalid phone number,Enter letters in phone field,Invalid phone message should appear,Medium,Not Executed
+QC040,Checkout,Apply valid coupon,Enter a valid coupon code,Discount should be applied to total,Medium,Not Executed
+QC041,Checkout,Apply invalid coupon,Enter a wrong coupon code,Invalid coupon message; total unchanged,Medium,Not Executed
+QC042,Payment,Invalid card number,Enter a 10-digit card number,Card validation error should appear,High,Not Executed
+QC043,Payment,Expired card,Enter a past expiry date,Expired card error should appear,High,Not Executed
+QC044,Payment,Cash on Delivery option,Select COD and place order,Order should be placed without card details,Medium,Not Executed
+QC045,Order,Order ID displayed on confirmation,Place an order,Unique order ID should be displayed,High,Not Executed
+QC046,UI,Broken images check,Browse home and listing pages,No broken images should be visible,Low,Not Executed
+QC047,UI,Cross-browser compatibility,"Open site in Chrome, Firefox and Edge",Layout and functions should work in all,Medium,Not Executed
+QC048,Security,Direct checkout URL without login,Open checkout URL while logged out,User should be redirected to login page,High,Not Executed
+QC049,Navigation,Breadcrumb navigation,Open a product and click a breadcrumb link,Correct parent page should open,Low,Not Executed
+QC050,Navigation,Footer links,Click each footer link,Each link should open the correct page,Low,Not Executed

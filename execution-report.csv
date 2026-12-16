@@ -1,0 +1,51 @@
+Test Case ID,Module,Test Scenario,Priority,Sample Status,Data Type
+QC001,Registration,Register with valid details,High,Passed,SAMPLE DATA - illustrative only
+QC002,Registration,Submit empty registration form,Medium,Passed,SAMPLE DATA - illustrative only
+QC003,Login,Login with valid credentials,High,Passed,SAMPLE DATA - illustrative only
+QC004,Login,Login with invalid password,High,Passed,SAMPLE DATA - illustrative only
+QC005,Search,Search for an existing product,High,Passed,SAMPLE DATA - illustrative only
+QC006,Search,Search for unavailable product,Medium,Passed,SAMPLE DATA - illustrative only
+QC007,Cart,Add product to cart,High,Passed,SAMPLE DATA - illustrative only
+QC008,Cart,Remove product from cart,Medium,Passed,SAMPLE DATA - illustrative only
+QC009,Cart,Update product quantity,High,Passed,SAMPLE DATA - illustrative only
+QC010,Checkout,Submit checkout with empty fields,High,Passed,SAMPLE DATA - illustrative only
+QC011,Checkout,Enter valid delivery details,High,Passed,SAMPLE DATA - illustrative only
+QC012,Order,Place an order with valid details,High,Passed,SAMPLE DATA - illustrative only
+QC013,Navigation,Open product details,Medium,Passed,SAMPLE DATA - illustrative only
+QC014,UI,Check mobile responsiveness,Medium,Failed,SAMPLE DATA - illustrative only
+QC015,Security,Check password masking,Medium,Passed,SAMPLE DATA - illustrative only
+QC016,Registration,Register with invalid email format,Medium,Passed,SAMPLE DATA - illustrative only
+QC017,Registration,Register with weak password,Medium,Passed,SAMPLE DATA - illustrative only
+QC018,Registration,Register with already used email,High,Failed,SAMPLE DATA - illustrative only
+QC019,Registration,Password and confirm password mismatch,Medium,Passed,SAMPLE DATA - illustrative only
+QC020,Login,Login with empty fields,Medium,Passed,SAMPLE DATA - illustrative only
+QC021,Login,Login with unregistered user,Medium,Passed,SAMPLE DATA - illustrative only
+QC022,Login,Logout from account,High,Passed,SAMPLE DATA - illustrative only
+QC023,Login,Forgot password link,Low,Passed,SAMPLE DATA - illustrative only
+QC024,Search,Search using partial keyword,Medium,Passed,SAMPLE DATA - illustrative only
+QC025,Search,Search is case-insensitive,Low,Passed,SAMPLE DATA - illustrative only
+QC026,Search,Search with special characters,Medium,Failed,SAMPLE DATA - illustrative only
+QC027,Search,Sort results by price,Medium,Passed,SAMPLE DATA - illustrative only
+QC028,Filter,Filter by price range,High,Passed,SAMPLE DATA - illustrative only
+QC029,Filter,Filter by category,High,Passed,SAMPLE DATA - illustrative only
+QC030,Filter,Filter by rating,Low,Passed,SAMPLE DATA - illustrative only
+QC031,Filter,Clear all filters,Low,Failed,SAMPLE DATA - illustrative only
+QC032,Product Details,Product images display,Medium,Passed,SAMPLE DATA - illustrative only
+QC033,Product Details,Out-of-stock product behaviour,High,Passed,SAMPLE DATA - illustrative only
+QC034,Cart,Set quantity to zero,Medium,Failed,SAMPLE DATA - illustrative only
+QC035,Cart,Cart persists after refresh,Medium,Passed,SAMPLE DATA - illustrative only
+QC036,Cart,Cart total calculation,High,Passed,SAMPLE DATA - illustrative only
+QC037,Cart,Empty cart message,Low,Passed,SAMPLE DATA - illustrative only
+QC038,Checkout,Invalid pincode,Medium,Failed,SAMPLE DATA - illustrative only
+QC039,Checkout,Invalid phone number,Medium,Passed,SAMPLE DATA - illustrative only
+QC040,Checkout,Apply valid coupon,Medium,Passed,SAMPLE DATA - illustrative only
+QC041,Checkout,Apply invalid coupon,Medium,Failed,SAMPLE DATA - illustrative only
+QC042,Payment,Invalid card number,High,Passed,SAMPLE DATA - illustrative only
+QC043,Payment,Expired card,High,Failed,SAMPLE DATA - illustrative only
+QC044,Payment,Cash on Delivery option,Medium,Blocked,SAMPLE DATA - illustrative only
+QC045,Order,Order ID displayed on confirmation,High,Blocked,SAMPLE DATA - illustrative only
+QC046,UI,Broken images check,Low,Failed,SAMPLE DATA - illustrative only
+QC047,UI,Cross-browser compatibility,Medium,Blocked,SAMPLE DATA - illustrative only
+QC048,Security,Direct checkout URL without login,High,Failed,SAMPLE DATA - illustrative only
+QC049,Navigation,Breadcrumb navigation,Low,Passed,SAMPLE DATA - illustrative only
+QC050,Navigation,Footer links,Low,Passed,SAMPLE DATA - illustrative only

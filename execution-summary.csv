@@ -1,0 +1,8 @@
+Metric,Value,Note
+Total Test Cases,50,SAMPLE DATA - not from real testing
+Executed,47,SAMPLE DATA - not from real testing
+Passed,37,SAMPLE DATA - not from real testing
+Failed,10,SAMPLE DATA - not from real testing
+Blocked,3,SAMPLE DATA - not from real testing
+Not Executed,0,SAMPLE DATA - not from real testing
+Pass Percentage,78.7% of executed,SAMPLE DATA - not from real testing

@@ -1,0 +1,21 @@
+Bug ID,Module,Defect Title,Steps to Reproduce,Expected Result,Actual Result,Severity,Priority,Related Test Case,Status
+BUG001,Registration,Duplicate email accepted during registration,"1. Open Register page
+2. Enter an already registered email
+3. Submit",Duplicate account message should appear,Sample: a second account is created with the same email,High,High,QC018,Illustrative (sample defect)
+BUG002,Search,Special characters cause blank results page,"1. Enter '@#$%' in search
+2. Press Enter",'No results' message should appear,Sample: blank page with no message,Medium,Medium,QC026,Illustrative (sample defect)
+BUG003,Cart,Quantity 0 leaves item in cart with 0 total,"1. Add item
+2. Set quantity to 0",Item removed or error shown,Sample: item stays with price 0,Medium,Medium,QC034,Illustrative (sample defect)
+BUG004,Checkout,Pincode field accepts 3 digits,"1. Go to checkout
+2. Enter 3-digit pincode
+3. Submit",Invalid pincode message should appear,Sample: form submits successfully,Medium,High,QC038,Illustrative (sample defect)
+BUG005,Checkout,Invalid coupon gives no feedback,"1. Enter wrong coupon
+2. Click Apply",Invalid coupon message should appear,"Sample: nothing happens, no message",Low,Medium,QC041,Illustrative (sample defect)
+BUG006,Payment,Expired card is accepted,"1. Enter card with past expiry
+2. Pay",Expired card error should appear,Sample: payment proceeds,High,High,QC043,Illustrative (sample defect)
+BUG007,Security,Checkout URL opens without login,"1. Logout
+2. Open checkout URL directly",Redirect to login page,Sample: checkout page loads for guest,High,High,QC048,Illustrative (sample defect)
+BUG008,UI,Layout overflows on mobile viewport,1. Open site at 375px width,Content should fit the viewport,Sample: horizontal scrolling appears on cart page,Low,Medium,QC014,Illustrative (sample defect)
+BUG009,UI,Product image broken on listing page,1. Open product listing,All images should load,Sample: one product shows broken image icon,Low,Low,QC046,Illustrative (sample defect)
+BUG010,Filter,Clear Filters does not reset price range,"1. Apply price filter
+2. Click Clear",All products shown again,Sample: price filter remains applied,Low,Medium,QC031,Illustrative (sample defect)
